@@ -1,0 +1,25 @@
+{
+  "module": {
+    "id": "magpie",
+    "name": "Magpie",
+    "version": "1.0.13",
+    "versionCode": 10013,
+    "author": "Yoo"
+  },
+  "core_version": "0.1.5564",
+  "bun_version": "1.4.5",
+  "asset": "magpie-1.0.13-core-0.1.5564.zip",
+  "size": 66161506,
+  "sha256": "fbaa10ec5c9efacf03efaf965ac4d982b0ea6162c042d0c29d39ce594fb94df4",
+  "component_sha256": {
+    "core": "ad88986793a4224dbfc4002500959590289d26a0670e4d0a5499ab9dc47a1b30",
+    "bun": "1a0f8ebfc8c348bc3b9b00b515fd2247f9974dcf21b4337fbcd214fef595864e",
+    "proxy": "f131c28a066084ad880268356b47dc2c3eb84a0a4a528caeb7dc19948f8fe542"
+  },
+  "changes_from_1_0_12": [
+    "module.prop"
+  ],
+  "other_module_entries_unchanged": 32,
+  "current_targeted_tests_passed": 72,
+  "live_manager_install_tested": false
+}
