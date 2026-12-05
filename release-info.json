@@ -2,37 +2,34 @@
   "module": {
     "id": "magpie",
     "name": "Magpie",
-    "version": "2.0.4",
-    "versionCode": 20004,
+    "version": "2.0.5",
+    "versionCode": 20005,
     "author": "Yoo"
   },
   "core_version": "0.1.5773",
   "bun_version": "1.4.5",
-  "asset": "magpie-2.0.4-core-0.1.5773.zip",
-  "size": 64949395,
-  "sha256": "f15e9ac24ad283da376380a1ff3a6f0f420fa1f647be82ab79dbd5c703cc9aee",
+  "asset": "magpie-2.0.5-core-0.1.5773.zip",
+  "size": 64957582,
+  "sha256": "363d25c7bc34a16c261941c163458606604af05941829ced6f9f9bf7afed582a",
   "component_sha256": {
     "core": "de0e28195b1efbe169441e40d1edb6a7eeb1dac28a299ed7a674fdcda1668ebf",
     "bun": "1a0f8ebfc8c348bc3b9b00b515fd2247f9974dcf21b4337fbcd214fef595864e"
   },
-  "previous_module_version": "2.0.3",
-  "previous_core_version": "0.1.5752",
+  "previous_module_version": "2.0.4",
+  "previous_core_version": "0.1.5773",
   "changes_from_previous": [
     "customize.sh",
     "module.prop",
-    "payload.sha256",
-    "payload.xz.sha256",
-    "payload/magpie-android-arm64.xz",
-    "plugin-install.sh",
-    "uninstall.sh"
+    "plugin-install.sh"
   ],
-  "other_module_entries_unchanged": 22,
-  "added_module_files": [],
-  "removed_module_files": [
-    "plugin/xingchi-window/package.json",
-    "plugin/xingchi-window/xingchi-window.middleware.mjs"
+  "other_module_entries_unchanged": 26,
+  "added_module_files": [
+    "plugin/xingchi-guard/README.md",
+    "plugin/xingchi-guard/package.json",
+    "plugin/xingchi-guard/xingchi-guard.middleware.mjs"
   ],
-  "current_targeted_tests_passed": 217,
+  "removed_module_files": [],
+  "current_targeted_tests_passed": 203,
   "live_manager_install_tested": false,
   "legacy_proxy_coverage": {
     "live_owned_success_path_exercised": false,
