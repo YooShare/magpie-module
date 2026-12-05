@@ -2,22 +2,22 @@
   "module": {
     "id": "magpie",
     "name": "Magpie",
-    "version": "2.0.0",
-    "versionCode": 20000,
+    "version": "2.0.1",
+    "versionCode": 20001,
     "author": "Yoo"
   },
-  "core_version": "0.1.5648",
+  "core_version": "0.1.5715",
   "bun_version": "1.4.5",
-  "asset": "magpie-2.0.0-core-0.1.5648.zip",
-  "size": 66424827,
-  "sha256": "2d74200d1dd2723db24eea2722ad9cd9a1c98284628f2efc945d3942dd44abf8",
+  "asset": "magpie-2.0.1-core-0.1.5715.zip",
+  "size": 66600409,
+  "sha256": "6ad1d437a49f5437b39d356266a7f5fd0a6d54fdd2701078247fc5935e931be2",
   "component_sha256": {
-    "core": "7ff48ba896038a76a5c5ef182f4ecc90596734009bd1325b615654df72048541",
+    "core": "a19274c9c0bd88456c18d57be5487468d560553e02c9ad3514f825f5247cbdfd",
     "bun": "1a0f8ebfc8c348bc3b9b00b515fd2247f9974dcf21b4337fbcd214fef595864e",
     "proxy": "f131c28a066084ad880268356b47dc2c3eb84a0a4a528caeb7dc19948f8fe542"
   },
-  "previous_module_version": "1.0.13",
-  "previous_core_version": "0.1.5564",
+  "previous_module_version": "2.0.0",
+  "previous_core_version": "0.1.5648",
   "changes_from_previous": [
     "customize.sh",
     "module.prop",
