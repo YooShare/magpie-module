@@ -1,19 +1,22 @@
 # Magpie Module
 
 Android ARM64 的 Magpie 模块发布仓库，供支持通用模块更新格式的 **KernelSU / Magisk / APatch** 使用。
-本仓库是模块封装与分发工程，不是 [Magpie 上游项目](https://github.com/yetone/magpie) 的官方仓库。
+本仓库是模块封装与分发工程；[Magpie 上游项目](https://github.com/yetone/magpie)提供官方核心。
 
 ## 下载和安装
 
 - [最新正式发布](https://github.com/YooShare/magpie-module/releases/latest)
-- 当前模块 **2.0.6 / 20006**，Magpie 核心 **0.1.5831**，Bun **1.4.5**。
+- 当前模块 **2.0.7 / 20007**，Magpie 核心 **0.1.5860**，Bun **1.4.5**。
 - 从 Releases 下载完整模块 ZIP，在所用 Root 管理器中确认安装，并按管理器提示重启。
-- 仅适用于 Android ARM64；原管理器 WebUI 与浏览器 Action 入口保留。
+- 仅适用于 Android ARM64；保留原管理器 WebUI 和浏览器 Action 入口。
 
 ## 本版变化
 
-- Magpie 核心更新至官方 **0.1.5831**。
-- xingchi-guard 的 `PROVIDER_IDS` 新增精确值 `xingchi`。原四个 ID、`onRequest` 模型匹配范围及其余算法保持原样。
+- Magpie 核心更新至官方 **0.1.5860**。
+- 内置 xingchi-guard 采用 xingchi-window **0.8.0** 的完整处理逻辑，并保留精确 provider ID `xingchi`。
+- 插件通过 `onRequest`、`onProvider` 接入核心统计；在承接请求的核心 WebUI 的 Plugins → Installed 卡片中查看调用次数与平均耗时。
+
+调用次数是 hook 执行总数，一次请求可能触发多个 hook；平均值为 hook 执行耗时。计数保存在当前核心进程中，重启或插件重载后清零。官方卡片会在加载、操作或返回页面时刷新；具体更新频率由官方核心决定。
 
 ## 在线更新
 
@@ -21,15 +24,16 @@ Android ARM64 的 Magpie 模块发布仓库，供支持通用模块更新格式�
 https://raw.githubusercontent.com/YooShare/magpie-module/main/update.json
 ```
 
-管理器读取四字段清单并比较 `versionCode`，由用户在管理器中确认下载和安装；不提供后台静默刷入。1.0.12 及更早版本需要先手动安装 1.0.13 或更新版本一次。
+管理器读取四字段清单并比较 `versionCode`，下载和安装由用户在管理器中确认。1.0.12 及更早版本需先手动安装 1.0.13 或更新版本。
 
 ## 本版验证范围
 
-维护者已明确授权本轮不进行 Android 原生验证而直接发布。本版完成 69 项本地检查；Android ARM64 核心/Bun、core/moejs、完整安装器原生回归和实机管理器验证本轮均为 **NOT_RUN**。旧版测试不计入本轮，不能把这些本地检查解读为 Android 原生或实机兼容保证。完整记录见 [release-info.json](release-info.json)。
+本轮已通过 108 项定向检查，覆盖插件来源和处理逻辑、同版 Linux x64 核心 / moejs 统计与官方卡片、更新契约、安装包逐条目比较和可复现构建。Linux 执行结果和界面证据按各自环境记录。
 
-## 完整性和安全
+维护者已明确授权在无法执行 Android 原生验证时跳过。本轮 Android ARM64 核心 / Bun、完整 Android 安装器和实机管理器安装验证均为 **NOT_RUN**。Linux 结果不替代 Android 或实机验证；历史测试未计入本轮。详见 [release-info.json](release-info.json)。
 
-- 完整 ZIP 的 SHA256 见 [SHA256SUMS](SHA256SUMS)，压缩载荷和安装后原始载荷的双哈希检查保留。
-- 包以 Root 权限安装，请核对仓库归属及对应 Release；HTTPS 与 SHA256 不替代独立发布者签名。
-- 本仓库不存放用户配置、账号、聊天记录、设备日志或认证令牌。
-- [第三方组件与来源](THIRD_PARTY.md)及 [licenses](licenses)保留各自权利，不把整包统一声明为 MIT。
+## 完整性和来源
+
+- 完整 ZIP 的 SHA256 见 [SHA256SUMS](SHA256SUMS)。保留压缩载荷与安装后原始载荷双哈希检查。
+- 公开仓库仅存放发布文件；本机配置、账号、聊天记录、日志和认证令牌均不上传。
+- 各组件的许可证及来源见 [THIRD_PARTY.md](THIRD_PARTY.md)和 [licenses](licenses)。

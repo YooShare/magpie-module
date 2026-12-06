@@ -2,64 +2,89 @@
   "module": {
     "id": "magpie",
     "name": "Magpie",
-    "version": "2.0.6",
-    "versionCode": 20006,
+    "version": "2.0.7",
+    "versionCode": 20007,
     "author": "Yoo"
   },
-  "core_version": "0.1.5831",
+  "core_version": "0.1.5860",
   "bun_version": "1.4.5",
-  "asset": "magpie-2.0.6-core-0.1.5831.zip",
-  "size": 65102966,
-  "sha256": "39f90658d3d334d39c5314be44f269ac662d2f2aca9e3593a10a25333bfe00a5",
+  "asset": "magpie-2.0.7-core-0.1.5860.zip",
+  "size": 65152417,
+  "sha256": "6ecd38fea229c654d4922bce4e28f1bb69514379eb3445f4d5a59c9e9b321796",
   "component_sha256": {
-    "core": "5f574b7bba55b8b3afc00f2b2aafb1c984d1c606e095fa026ae4485c8bcb4665",
+    "core": "08a8a8289e3521610faa5509f2d14d82b38bdebee8346afb42fc608fa8340665",
     "bun": "1a0f8ebfc8c348bc3b9b00b515fd2247f9974dcf21b4337fbcd214fef595864e"
   },
-  "previous_module_version": "2.0.5",
-  "previous_core_version": "0.1.5773",
+  "previous_module_version": "2.0.6",
+  "previous_core_version": "0.1.5831",
   "changes_from_previous": [
     "customize.sh",
     "module.prop",
     "payload.sha256",
     "payload.xz.sha256",
     "payload/magpie-android-arm64.xz",
+    "plugin/xingchi-guard/README.md",
+    "plugin/xingchi-guard/package.json",
     "plugin/xingchi-guard/xingchi-guard.middleware.mjs"
   ],
-  "other_module_entries_unchanged": 26,
+  "other_module_entries_unchanged": 24,
   "added_module_files": [],
   "removed_module_files": [],
   "guard": {
     "version": "0.8.0",
-    "source_archive_sha256": "e4b1b68af8c6e9536559a4156c6652d5d4841b16b1dd94a2f1af091e440dfa46",
-    "source_middleware_sha256": "f993d41eb69b5acdea109533ba090e246ebd2e365e854437bc2b5574d7c4fd4a",
-    "installed_middleware_sha256": "fbd5ecc6ff9933c9e30986f64ed179c87c2bb3297d2621d864af131f81dd487b",
+    "upstream_name": "xingchi-window",
+    "source_archive": "upstream/xingchi-window-0.8.0.zip",
+    "source_archive_sha256": "2b4a7ba7b3d69d59f7d3b7352e15a57454d09621e5dc5b865d7d0ca27ceeb9de",
+    "source_middleware": "xingchi-window.middleware.mjs",
+    "source_middleware_sha256": "bc4e5ae824dd02983eafd4a0d673c096b19934d7df0f88944a15fb71b76ebc8d",
+    "source_manifest_sha256": "0364f78ab8c4d8615b9437f6cd794f6718fde3699dc873bcd39badcfe949b55e",
+    "installed_directory": "plugin/xingchi-guard",
+    "installed_name": "xingchi-guard",
+    "installed_middleware": "xingchi-guard.middleware.mjs",
+    "installed_middleware_sha256": "419a3bbf28bbd71c77c82ad5bdd83a947274fa7e9a9df8162c6a88074fd67bac",
+    "installed_manifest_sha256": "c41862e10dec0b567b8e2a2c04668069ea0599a9b2787e93efcfb1707fa28475",
+    "installed_readme_sha256": "276205d269714d5eab7f0588c8d0d63361e05eeddbba37ba951ce87dc4fa0e9c",
     "local_modification": {
-      "kind": "provider_ids_addition",
+      "kind": "window_to_guard_adaptation",
       "provider_ids": [
         "xingchi"
       ],
-      "base_middleware_sha256": "f993d41eb69b5acdea109533ba090e246ebd2e365e854437bc2b5574d7c4fd4a"
+      "base_middleware_sha256": "bc4e5ae824dd02983eafd4a0d673c096b19934d7df0f88944a15fb71b76ebc8d"
     }
   },
+  "statistics": {
+    "source": "same-process core/moejs hooks",
+    "hooks": [
+      "onRequest",
+      "onProvider"
+    ],
+    "calls_are_requests": false,
+    "persistence": "process memory; resets on reload"
+  },
   "validation": {
-    "local_checks_passed": 69,
-    "local_suites": {
-      "node_synthetic": {
-        "passed": 20,
-        "host": "Windows AMD64 Node v24.14.0"
-      },
+    "local_checks_passed": 108,
+    "suites": {
       "guard_provenance": {
-        "passed": 20,
-        "subtests": 23,
-        "host": "WSL Linux x86_64 Python 3.12.3"
+        "passed": 30,
+        "subcases": 37,
+        "environment": "WSL Linux Python; fixed source and private negative fixtures"
+      },
+      "node_differential": {
+        "passed": 26,
+        "subcases": 333,
+        "environment": "WSL Linux Node; synthetic source-vs-installed guard"
+      },
+      "core_statistics_and_official_card": {
+        "passed": 23,
+        "environment": "Official Linux x64 0.1.5860 core/moejs, loopback mock and actual Edge official Installed UI"
       },
       "update_contract": {
         "passed": 28,
-        "host": "WSL Linux x86_64"
+        "environment": "WSL Linux Python; actual ZIP and negative fixtures"
       },
-      "offline_archive_comparison": {
+      "archive_comparison": {
         "passed": 1,
-        "host": "WSL Linux x86_64"
+        "environment": "WSL Linux Python; 2.0.6 frozen fingerprints"
       }
     },
     "native_status": "NOT_RUN",
