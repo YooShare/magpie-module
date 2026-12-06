@@ -2,43 +2,70 @@
   "module": {
     "id": "magpie",
     "name": "Magpie",
-    "version": "2.0.5",
-    "versionCode": 20005,
+    "version": "2.0.6",
+    "versionCode": 20006,
     "author": "Yoo"
   },
-  "core_version": "0.1.5773",
+  "core_version": "0.1.5831",
   "bun_version": "1.4.5",
-  "asset": "magpie-2.0.5-core-0.1.5773.zip",
-  "size": 64957582,
-  "sha256": "363d25c7bc34a16c261941c163458606604af05941829ced6f9f9bf7afed582a",
+  "asset": "magpie-2.0.6-core-0.1.5831.zip",
+  "size": 65102966,
+  "sha256": "39f90658d3d334d39c5314be44f269ac662d2f2aca9e3593a10a25333bfe00a5",
   "component_sha256": {
-    "core": "de0e28195b1efbe169441e40d1edb6a7eeb1dac28a299ed7a674fdcda1668ebf",
+    "core": "5f574b7bba55b8b3afc00f2b2aafb1c984d1c606e095fa026ae4485c8bcb4665",
     "bun": "1a0f8ebfc8c348bc3b9b00b515fd2247f9974dcf21b4337fbcd214fef595864e"
   },
-  "previous_module_version": "2.0.4",
+  "previous_module_version": "2.0.5",
   "previous_core_version": "0.1.5773",
   "changes_from_previous": [
     "customize.sh",
     "module.prop",
-    "plugin-install.sh"
-  ],
-  "other_module_entries_unchanged": 26,
-  "added_module_files": [
-    "plugin/xingchi-guard/README.md",
-    "plugin/xingchi-guard/package.json",
+    "payload.sha256",
+    "payload.xz.sha256",
+    "payload/magpie-android-arm64.xz",
     "plugin/xingchi-guard/xingchi-guard.middleware.mjs"
   ],
+  "other_module_entries_unchanged": 26,
+  "added_module_files": [],
   "removed_module_files": [],
-  "current_targeted_tests_passed": 203,
-  "live_manager_install_tested": false,
-  "legacy_proxy_coverage": {
-    "live_owned_success_path_exercised": false,
-    "proc_exe_mode": "proot-host-exec-bridge",
-    "limitations": [
-      "The positive live-owned exact-executable retirement path cannot be exercised with this host proc view. The unmodified helper is tested to fail closed instead; no substituted executable-ownership proof is used."
-    ]
+  "guard": {
+    "version": "0.8.0",
+    "source_archive_sha256": "e4b1b68af8c6e9536559a4156c6652d5d4841b16b1dd94a2f1af091e440dfa46",
+    "source_middleware_sha256": "f993d41eb69b5acdea109533ba090e246ebd2e365e854437bc2b5574d7c4fd4a",
+    "installed_middleware_sha256": "fbd5ecc6ff9933c9e30986f64ed179c87c2bb3297d2621d864af131f81dd487b",
+    "local_modification": {
+      "kind": "provider_ids_addition",
+      "provider_ids": [
+        "xingchi"
+      ],
+      "base_middleware_sha256": "f993d41eb69b5acdea109533ba090e246ebd2e365e854437bc2b5574d7c4fd4a"
+    }
   },
-  "validation_limitations": [
-    "The positive live-owned exact-executable retirement path cannot be exercised with this host proc view. The unmodified helper is tested to fail closed instead; no substituted executable-ownership proof is used."
-  ]
+  "validation": {
+    "local_checks_passed": 69,
+    "local_suites": {
+      "node_synthetic": {
+        "passed": 20,
+        "host": "Windows AMD64 Node v24.14.0"
+      },
+      "guard_provenance": {
+        "passed": 20,
+        "subtests": 23,
+        "host": "WSL Linux x86_64 Python 3.12.3"
+      },
+      "update_contract": {
+        "passed": 28,
+        "host": "WSL Linux x86_64"
+      },
+      "offline_archive_comparison": {
+        "passed": 1,
+        "host": "WSL Linux x86_64"
+      }
+    },
+    "native_status": "NOT_RUN",
+    "native_validation_waived_by_maintainer": true,
+    "tests_complete": false,
+    "historical_tests_reused": false,
+    "live_manager_install_tested": false
+  }
 }
