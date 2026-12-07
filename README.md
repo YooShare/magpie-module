@@ -6,15 +6,17 @@ Android ARM64 的 Magpie 模块发布仓库，供支持通用模块更新格式�
 ## 下载和安装
 
 - [最新正式发布](https://github.com/YooShare/magpie-module/releases/latest)
-- 当前模块 **2.0.7 / 20007**，Magpie 核心 **0.1.5860**，Bun **1.4.5**。
+- 当前模块 **2.0.8 / 20008**，Magpie 核心 **0.1.5910**，Bun **1.4.5**。
 - 从 Releases 下载完整模块 ZIP，在所用 Root 管理器中确认安装，并按管理器提示重启。
 - 仅适用于 Android ARM64；保留原管理器 WebUI 和浏览器 Action 入口。
 
 ## 本版变化
 
-- Magpie 核心更新至官方 **0.1.5860**。
-- 内置 xingchi-guard 采用 xingchi-window **0.8.0** 的完整处理逻辑，并保留精确 provider ID `xingchi`。
-- 插件通过 `onRequest`、`onProvider` 接入核心统计；在承接请求的核心 WebUI 的 Plugins → Installed 卡片中查看调用次数与平均耗时。
+- Magpie 核心更新至官方 **0.1.5910**。
+
+## 插件统计
+
+内置 xingchi-guard 0.8.0 通过 `onRequest`、`onProvider` 接入核心统计；在承接请求的核心 WebUI 的 Plugins → Installed 卡片中查看调用次数与平均耗时。
 
 调用次数是 hook 执行总数，一次请求可能触发多个 hook；平均值为 hook 执行耗时。计数保存在当前核心进程中，重启或插件重载后清零。官方卡片会在加载、操作或返回页面时刷新；具体更新频率由官方核心决定。
 

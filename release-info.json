@@ -2,32 +2,29 @@
   "module": {
     "id": "magpie",
     "name": "Magpie",
-    "version": "2.0.7",
-    "versionCode": 20007,
+    "version": "2.0.8",
+    "versionCode": 20008,
     "author": "Yoo"
   },
-  "core_version": "0.1.5860",
+  "core_version": "0.1.5910",
   "bun_version": "1.4.5",
-  "asset": "magpie-2.0.7-core-0.1.5860.zip",
-  "size": 65152417,
-  "sha256": "6ecd38fea229c654d4922bce4e28f1bb69514379eb3445f4d5a59c9e9b321796",
+  "asset": "magpie-2.0.8-core-0.1.5910.zip",
+  "size": 65239547,
+  "sha256": "10b5701ffe2c7164528c4713119f554f7ccc48f113aa5ec850c051f86de58e44",
   "component_sha256": {
-    "core": "08a8a8289e3521610faa5509f2d14d82b38bdebee8346afb42fc608fa8340665",
+    "core": "43455dfd65ee46c573b594f8263a6269147d31818559b0eda1f6216ffd5636f4",
     "bun": "1a0f8ebfc8c348bc3b9b00b515fd2247f9974dcf21b4337fbcd214fef595864e"
   },
-  "previous_module_version": "2.0.6",
-  "previous_core_version": "0.1.5831",
+  "previous_module_version": "2.0.7",
+  "previous_core_version": "0.1.5860",
   "changes_from_previous": [
     "customize.sh",
     "module.prop",
     "payload.sha256",
     "payload.xz.sha256",
-    "payload/magpie-android-arm64.xz",
-    "plugin/xingchi-guard/README.md",
-    "plugin/xingchi-guard/package.json",
-    "plugin/xingchi-guard/xingchi-guard.middleware.mjs"
+    "payload/magpie-android-arm64.xz"
   ],
-  "other_module_entries_unchanged": 24,
+  "other_module_entries_unchanged": 27,
   "added_module_files": [],
   "removed_module_files": [],
   "guard": {
@@ -76,7 +73,7 @@
       },
       "core_statistics_and_official_card": {
         "passed": 23,
-        "environment": "Official Linux x64 0.1.5860 core/moejs, loopback mock and actual Edge official Installed UI"
+        "environment": "Official Linux x64 0.1.5910 core/moejs, loopback mock and actual Edge official Installed UI"
       },
       "update_contract": {
         "passed": 28,
@@ -84,7 +81,7 @@
       },
       "archive_comparison": {
         "passed": 1,
-        "environment": "WSL Linux Python; 2.0.6 frozen fingerprints"
+        "environment": "WSL Linux Python; 2.0.7 frozen fingerprints"
       }
     },
     "native_status": "NOT_RUN",
