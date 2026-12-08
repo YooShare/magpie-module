@@ -6,13 +6,13 @@ Android ARM64 的 Magpie 模块发布仓库，供支持通用模块更新格式�
 ## 下载和安装
 
 - [最新正式发布](https://github.com/YooShare/magpie-module/releases/latest)
-- 当前模块 **2.0.8 / 20008**，Magpie 核心 **0.1.5910**，Bun **1.4.5**。
+- 当前模块 **2.0.9 / 20009**，Magpie 核心 **0.1.5954**，Bun **1.4.5**。
 - 从 Releases 下载完整模块 ZIP，在所用 Root 管理器中确认安装，并按管理器提示重启。
 - 仅适用于 Android ARM64；保留原管理器 WebUI 和浏览器 Action 入口。
 
 ## 本版变化
 
-- Magpie 核心更新至官方 **0.1.5910**。
+- Magpie 核心更新至官方 **0.1.5954**。
 
 ## 插件统计
 

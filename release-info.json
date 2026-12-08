@@ -2,21 +2,21 @@
   "module": {
     "id": "magpie",
     "name": "Magpie",
-    "version": "2.0.8",
-    "versionCode": 20008,
+    "version": "2.0.9",
+    "versionCode": 20009,
     "author": "Yoo"
   },
-  "core_version": "0.1.5910",
+  "core_version": "0.1.5954",
   "bun_version": "1.4.5",
-  "asset": "magpie-2.0.8-core-0.1.5910.zip",
-  "size": 65239547,
-  "sha256": "10b5701ffe2c7164528c4713119f554f7ccc48f113aa5ec850c051f86de58e44",
+  "asset": "magpie-2.0.9-core-0.1.5954.zip",
+  "size": 65415562,
+  "sha256": "b632e4ea56e7dec01f1be736a9809683af91d447d6f5a2753dc481bb187520d7",
   "component_sha256": {
-    "core": "43455dfd65ee46c573b594f8263a6269147d31818559b0eda1f6216ffd5636f4",
+    "core": "6b619c87200531956a110dcacc55bd984faead793e26b968d30db528f65d9e47",
     "bun": "1a0f8ebfc8c348bc3b9b00b515fd2247f9974dcf21b4337fbcd214fef595864e"
   },
-  "previous_module_version": "2.0.7",
-  "previous_core_version": "0.1.5860",
+  "previous_module_version": "2.0.8",
+  "previous_core_version": "0.1.5910",
   "changes_from_previous": [
     "customize.sh",
     "module.prop",
@@ -73,7 +73,7 @@
       },
       "core_statistics_and_official_card": {
         "passed": 23,
-        "environment": "Official Linux x64 0.1.5910 core/moejs, loopback mock and actual Edge official Installed UI"
+        "environment": "Official Linux x64 0.1.5954 core/moejs, loopback mock and actual Edge official Installed UI"
       },
       "update_contract": {
         "passed": 28,
@@ -81,7 +81,7 @@
       },
       "archive_comparison": {
         "passed": 1,
-        "environment": "WSL Linux Python; 2.0.7 frozen fingerprints"
+        "environment": "WSL Linux Python; 2.0.8 frozen fingerprints"
       }
     },
     "native_status": "NOT_RUN",
