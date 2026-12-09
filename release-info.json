@@ -2,21 +2,21 @@
   "module": {
     "id": "magpie",
     "name": "Magpie",
-    "version": "2.0.9",
-    "versionCode": 20009,
+    "version": "2.0.10",
+    "versionCode": 20010,
     "author": "Yoo"
   },
-  "core_version": "0.1.5954",
+  "core_version": "0.1.6026",
   "bun_version": "1.4.5",
-  "asset": "magpie-2.0.9-core-0.1.5954.zip",
-  "size": 65415562,
-  "sha256": "b632e4ea56e7dec01f1be736a9809683af91d447d6f5a2753dc481bb187520d7",
+  "asset": "magpie-2.0.10-core-0.1.6026.zip",
+  "size": 65496905,
+  "sha256": "ef357a2f2c90db8f167a367bcdb1eac0b0fbf4a45fd5893f721b57ea14f08aef",
   "component_sha256": {
-    "core": "6b619c87200531956a110dcacc55bd984faead793e26b968d30db528f65d9e47",
+    "core": "8943c1e06f964bb794c74f15bd90c579e8385d5eb90363943fee24f84c8786eb",
     "bun": "1a0f8ebfc8c348bc3b9b00b515fd2247f9974dcf21b4337fbcd214fef595864e"
   },
-  "previous_module_version": "2.0.8",
-  "previous_core_version": "0.1.5910",
+  "previous_module_version": "2.0.9",
+  "previous_core_version": "0.1.5954",
   "changes_from_previous": [
     "customize.sh",
     "module.prop",
@@ -63,25 +63,21 @@
     "suites": {
       "guard_provenance": {
         "passed": 30,
-        "subcases": 37,
-        "environment": "WSL Linux Python; fixed source and private negative fixtures"
+        "subcases": 37
       },
       "node_differential": {
         "passed": 26,
-        "subcases": 333,
-        "environment": "WSL Linux Node; synthetic source-vs-installed guard"
+        "subcases": 333
       },
       "core_statistics_and_official_card": {
         "passed": 23,
-        "environment": "Official Linux x64 0.1.5954 core/moejs, loopback mock and actual Edge official Installed UI"
+        "scope": "official Linux x64 core and actual Edge/CDP page; NOT Android-native"
       },
       "update_contract": {
-        "passed": 28,
-        "environment": "WSL Linux Python; actual ZIP and negative fixtures"
+        "passed": 28
       },
       "archive_comparison": {
-        "passed": 1,
-        "environment": "WSL Linux Python; 2.0.8 frozen fingerprints"
+        "passed": 1
       }
     },
     "native_status": "NOT_RUN",
