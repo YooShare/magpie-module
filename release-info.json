@@ -2,21 +2,21 @@
   "module": {
     "id": "magpie",
     "name": "Magpie",
-    "version": "2.0.12",
-    "versionCode": 20012,
+    "version": "2.1.0",
+    "versionCode": 20100,
     "author": "Yoo"
   },
-  "core_version": "0.1.6361",
+  "core_version": "0.1.6465",
   "bun_version": "1.4.5",
-  "asset": "magpie-2.0.12-core-0.1.6361.zip",
-  "size": 66359545,
-  "sha256": "15ac81d85cf37232d2a7b74f29c232ec908980eb4713de84de1245b46c4930e5",
+  "asset": "magpie-2.1.0-core-0.1.6465.zip",
+  "size": 66556939,
+  "sha256": "398501bf91ab8583b106f205f7ef05428a4e589ee7f422517f2ae388e4bbc569",
   "component_sha256": {
-    "core": "9b064d2e83985bb90952a8ef3dd5a568c85dd79a4e4774072dff0e14ef65fd7d",
+    "core": "44a8091f78292486a355176964719a24b2c7cb77b63999a2119330d5c2dd0c7b",
     "bun": "1a0f8ebfc8c348bc3b9b00b515fd2247f9974dcf21b4337fbcd214fef595864e"
   },
-  "previous_module_version": "2.0.11",
-  "previous_core_version": "0.1.6211",
+  "previous_module_version": "2.0.12",
+  "previous_core_version": "0.1.6361",
   "changes_from_previous": [
     "customize.sh",
     "module.prop",
@@ -59,7 +59,7 @@
     "persistence": "process memory; resets on reload"
   },
   "validation": {
-    "local_checks_passed": 108,
+    "local_checks_passed": 85,
     "suites": {
       "guard_provenance": {
         "passed": 30,
@@ -69,10 +69,6 @@
         "passed": 26,
         "subcases": 333
       },
-      "core_statistics_and_official_card": {
-        "passed": 23,
-        "scope": "official Linux x64 core/moejs and actual Windows Edge/CDP page; NOT Android-native"
-      },
       "update_contract": {
         "passed": 28
       },
@@ -81,7 +77,7 @@
       }
     },
     "native_status": "NOT_RUN",
-    "native_validation_waived_by_maintainer": true,
+    "native_validation_waived_by_user": true,
     "tests_complete": false,
     "historical_tests_reused": false,
     "live_manager_install_tested": false

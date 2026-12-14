@@ -6,13 +6,13 @@ Android ARM64 的 Magpie 模块发布仓库，供支持通用模块更新格式�
 ## 下载和安装
 
 - [最新正式发布](https://github.com/YooShare/magpie-module/releases/latest)
-- 当前模块 **2.0.12 / 20012**，Magpie 核心 **0.1.6361**，Bun **1.4.5**。
+- 当前模块 **2.1.0 / 20100**，Magpie 核心 **0.1.6465**，Bun **1.4.5**。
 - 从 Releases 下载完整模块 ZIP，在所用 Root 管理器中确认安装，并按管理器提示重启。
 - 仅适用于 Android ARM64；保留原管理器 WebUI 和浏览器 Action 入口。
 
 ## 本版变化
 
-- Magpie 核心更新至官方 **0.1.6361**。
+- Magpie 核心更新至官方 **0.1.6465**。
 
 ## 插件统计
 
@@ -30,9 +30,9 @@ https://raw.githubusercontent.com/YooShare/magpie-module/main/update.json
 
 ## 本版验证范围
 
-本轮已通过 108 项定向检查，覆盖插件来源和处理逻辑、同版 Linux x64 核心 / moejs 统计与官方卡片、更新契约、安装包逐条目比较和可复现构建。Linux 执行结果和界面证据按各自环境记录。
+本轮已通过 85 项定向检查，覆盖官方核心来源与摘要、插件来源和处理逻辑、更新契约、32 项安装包逐条目比较及可复现构建；具体结果按本轮验证记录。
 
-维护者已明确授权在无法执行 Android 原生验证时跳过。本轮 Android ARM64 核心 / Bun、完整 Android 安装器和实机管理器安装验证均为 **NOT_RUN**。Linux 结果不替代 Android 或实机验证；历史测试未计入本轮。详见 [release-info.json](release-info.json)。
+本轮经用户明确确认，Android 原生验证无法执行时可按 NOT_RUN 记录并继续。本轮 Android ARM64 核心 / Bun、完整 Android 安装器和实机管理器安装验证均为 **NOT_RUN**。Linux 结果不替代 Android 或实机验证；历史测试未计入本轮。详见 [release-info.json](release-info.json)。
 
 ## 完整性和来源
 
