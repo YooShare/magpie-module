@@ -2,17 +2,17 @@
   "module": {
     "id": "magpie",
     "name": "Magpie",
-    "version": "2.1.3",
-    "versionCode": 20103,
+    "version": "2.1.4",
+    "versionCode": 20104,
     "author": "Yoo"
   },
-  "core_version": "0.1.6661",
+  "core_version": "0.1.7092",
   "bun_version": "1.4.5",
-  "asset": "magpie-2.1.3-core-0.1.6661.zip",
-  "size": 65918858,
-  "sha256": "9b064a0e57fc4768854a0e97195ddf6177ad5db735cbe1fc8a8960b3fead4700",
+  "asset": "magpie-2.1.4-core-0.1.7092.zip",
+  "size": 66735423,
+  "sha256": "77db20d7c9e17416b5f474e55d2ed74a6cddcb42cfe8d890f726b241003532d5",
   "component_sha256": {
-    "core": "a5cb4fc5f37cd0949c874a384ef1148e611fca1d823405a2f2c3f3b44e98749a",
+    "core": "df9dd47c9e2b950927cd862090cba1aa8cb58905e9ca75ae62fcb01a42c118cb",
     "bun": "1a0f8ebfc8c348bc3b9b00b515fd2247f9974dcf21b4337fbcd214fef595864e"
   },
   "previous_module_version": "2.1.2",
